@@ -1,2 +1,0 @@
-# ai-web-scraper
-Jdjdk
